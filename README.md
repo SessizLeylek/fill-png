@@ -1,4 +1,4 @@
-# Fill-PNG.exe
+# Fill-PNG
 
 ### Clanker Warning!
 
@@ -8,12 +8,12 @@
 
 **Patches transparent gaps in png images with its averaged neighbour colors.**
 
-Fill transparent PNG pixels and save a sibling file named <name>_filled.png.
+Fill transparent PNG pixels and save a sibling file named `<name>_filled.png`.
 The output uses 8-bit RGBA and replaces any existing file at that path.
 
 ## Usage
 
-```odin
+```
   fill_png <image.png> [sor|idw]
   fill_png [--method sor|idw] <image.png>
 ```
